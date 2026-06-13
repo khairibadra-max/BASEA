@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Gestion des Commandes et Attestations Documentaires",
+  "description": "Système de gestion intelligente pour le traitement des commandes et l\u0027automatisation des attestations de cours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

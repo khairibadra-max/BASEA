@@ -1,0 +1,196 @@
+@import "tailwindcss";
+
+/* HIGH CONTRAST LIGHT MODE OVERRIDES */
+.light-high-contrast {
+  color-scheme: light !important;
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
+
+/* Base Body and Main layout overriders */
+.light-high-contrast,
+.light-high-contrast #root-app-portal,
+.light-high-contrast main#workspace-layout {
+  background-color: #f8fafc !important; /* Crisp clear grey background */
+  color: #1e293b !important;
+}
+
+/* Sidebar and Header Panels */
+.light-high-contrast aside#desktop-sidebar,
+.light-high-contrast #mobile-menu-header,
+.light-high-contrast header#app-header,
+.light-high-contrast #mobile-nav-panel {
+  background-color: #ffffff !important;
+  border-color: #94a3b8 !important; /* solid contrast borders */
+  color: #0f172a !important;
+}
+
+/* Adaptive styles for all Bento Grid cards and standard layout blocks */
+.light-high-contrast .bg-slate-900,
+.light-high-contrast .bg-slate-950,
+.light-high-contrast .bg-slate-850,
+.light-high-contrast .bg-slate-950\/60,
+.light-high-contrast .bg-slate-950\/40,
+.light-high-contrast .bg-slate-850\/35,
+.light-high-contrast .bg-slate-850\/60 {
+  background-color: #ffffff !important;
+  border-color: #475569 !important; /* dark slate border for incredible high contrast bento boxes */
+  border-width: 1.5px !important;
+  color: #0d1527 !important;
+  box-shadow: none !important;
+}
+
+/* Checkboxes and active form controls */
+.light-high-contrast input[type="checkbox"] {
+  border-color: #475569 !important;
+  background-color: #ffffff !important;
+}
+
+/* Keep primary action buttons prominent, but adjust hover styles */
+.light-high-contrast .bg-indigo-600 {
+  background-color: #4f46e5 !important;
+  color: #ffffff !important;
+}
+
+.light-high-contrast .hover\:bg-indigo-500:hover,
+.light-high-contrast .bg-indigo-600:hover {
+  background-color: #3730a3 !important;
+}
+
+/* Inactive button backgrounds */
+.light-high-contrast .bg-slate-950,
+.light-high-contrast .bg-slate-900,
+.light-high-contrast .bg-slate-850 {
+  background-color: #f1f5f9 !important;
+  color: #1e293b !important;
+  border-color: #94a3b8 !important;
+}
+
+/* Handle tables and dividers */
+.light-high-contrast .border-slate-800,
+.light-high-contrast .border-slate-850,
+.light-high-contrast .border-slate-750,
+.light-high-contrast .border-slate-650,
+.light-high-contrast .border-slate-755,
+.light-high-contrast .border-b,
+.light-high-contrast .border-t,
+.light-high-contrast .border-r {
+  border-color: #64748b !important; /* solid light charcoal lines */
+}
+
+/* Ensure divide lines display perfectly in light mode */
+.light-high-contrast .divide-slate-850 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #64748b !important;
+}
+
+/* Text elements color overrides to high contrast */
+.light-high-contrast .text-white {
+  color: #0f172a !important;
+}
+
+.light-high-contrast .text-slate-100 {
+  color: #0f172a !important;
+}
+
+.light-high-contrast .text-slate-200 {
+  color: #1e293b !important;
+}
+
+.light-high-contrast .text-slate-300 {
+  color: #1e293b !important;
+}
+
+.light-high-contrast .text-slate-400 {
+  color: #334155 !important; /* Much darker and highly readable gray */
+}
+
+.light-high-contrast .text-slate-500 {
+  color: #475569 !important; /* Readable medium gray */
+}
+
+.light-high-contrast .text-slate-600 {
+  color: #475569 !important;
+}
+
+/* Accent labels and indicators */
+.light-high-contrast .text-indigo-400,
+.light-high-contrast .text-indigo-300 {
+  color: #3730a3 !important; /* Dark solid indigo */
+}
+
+.light-high-contrast .text-green-400 {
+  color: #14532d !important; /* Dark solid forest green */
+}
+
+.light-high-contrast .text-amber-400,
+.light-high-contrast .text-amber-500 {
+  color: #7c2d12 !important; /* Dark clear amber */
+}
+
+.light-high-contrast .text-rose-400,
+.light-high-contrast .text-rose-500 {
+  color: #881337 !important; /* Dark solid red */
+}
+
+/* Form input fields & selects adapt values perfectly */
+.light-high-contrast input[type="text"],
+.light-high-contrast input[type="email"],
+.light-high-contrast input[type="search"],
+.light-high-contrast select {
+  background-color: #ffffff !important;
+  border-color: #475569 !important;
+  border-width: 1.5px !important;
+  color: #0f172a !important;
+}
+
+.light-high-contrast select {
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%23475569' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3E%3C/svg%3E") !important;
+}
+
+/* Ensure interactive elements feel amazing */
+.light-high-contrast .hover\:bg-slate-850:hover,
+.light-high-contrast .hover\:bg-slate-800:hover,
+.light-high-contrast .hover\:bg-slate-750:hover,
+.light-high-contrast .hover\:bg-slate-700:hover,
+.light-high-contrast .hover\:text-white:hover {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+/* Fix chat history and message indicators */
+.light-high-contrast div[class*="mr-6"] {
+  background-color: #f1f5f9 !important;
+  border-color: #94a3b8 !important;
+  color: #0f172a !important;
+}
+
+.light-high-contrast div[class*="ml-6"] {
+  background-color: #ffffff !important;
+  border-color: #475569 !important;
+  color: #0d1527 !important;
+}
+
+/* High Contrast SVG Chart Overrides */
+.light-high-contrast svg line {
+  stroke: #94a3b8 !important;
+}
+
+.light-high-contrast svg text {
+  fill: #0f172a !important;
+  font-weight: 600 !important;
+}
+
+.light-high-contrast svg rect {
+  fill: #ffffff !important;
+  stroke: #475569 !important;
+}
+
+/* Overwrite background gradients used in SVG layout */
+.light-high-contrast #chartGradient stop[offset="100%"] {
+  stop-color: #ffffff !important;
+}
+
+.light-high-contrast #chartGradient stop[offset="0%"] {
+  stop-color: #4f46e5 !important;
+  stop-opacity: 0.3 !important;
+}
